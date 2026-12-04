@@ -24,7 +24,7 @@ reduced_hamiltonians/
 └── train_pendulum.py  # script to train a reduced-order Hamiltonian Network
 ```
 
-### dataset<img width="1500" height="1500" alt="pendulum_mesh_full_traj" src="https://github.com/user-attachments/assets/7e8bfda1-35ed-42d9-b0ab-3d7da7014044" />
+### dataset
 
 <p align="center">
   <img width="300" alt="system" src="https://github.com/user-attachments/assets/c2075b58-acdb-4da5-81a2-1b55182f6839" />
